@@ -4,7 +4,7 @@ from ultralytics.data.converter import coco80_to_coco91_class
 
 
 class YOLODetector:
-    def __init__(self, model_name="yolov8l.pt", confidence_threshold=0.30, device=None, use_coco91_mapping=True):
+    def __init__(self, model_name="yolov8l.pt", confidence_threshold=0.25, device=None, use_coco91_mapping=True):
         self.device = device if device else ("cuda" if torch.cuda.is_available() else "cpu")
         self.confidence_threshold = confidence_threshold
         self.use_coco91_mapping = use_coco91_mapping

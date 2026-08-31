@@ -247,6 +247,16 @@ Otherwise, to reduce complexity and unnecessary dependencies, you can:
 
 These changes will not affect the current system's functionality.
 
+⚠️ Important Configuration Note
+
+For generating higher-quality detections and improving the training of the MLP refinement network, the YOLO detector is configured with a confidence threshold of:
+
+confidence_threshold=0.25
+
+This relatively low threshold is used during training-data generation to retain a larger set of candidate detections, providing more diverse samples for training the MLP refinement network.
+
+Depending on your experimental setup, you can adjust this value to match the YOLO confidence threshold used in the baseline experiments reported in the paper.
+
 ---
 
 ## 📊 Results
